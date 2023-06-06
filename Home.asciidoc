@@ -57,6 +57,7 @@ public class PPUtils {
         String re = Base64.getEncoder().encodeToString(signedData);
         return URLEncoder.encode(re);
     }
+//rsa MD5withRSA  实现
 
     public static String getMD5(String sb6) throws NoSuchAlgorithmException {
         MessageDigest messageDigest = MessageDigest.getInstance("MD5");
